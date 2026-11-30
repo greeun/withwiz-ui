@@ -13,6 +13,7 @@ const targets: Array<[string, string]> = [
   ['@withwiz/ui/react/primitives/form', 'Form'],
   ['@withwiz/ui/react/primitives/use-toast', 'useToast'],
   ['@withwiz/ui/react/utils/client-utils', 'cn'],
+  ['@withwiz/ui/react/theme', 'ThemeProvider'],
   ['@withwiz/ui/react/error', 'showFriendlyError'],
 ]
 
